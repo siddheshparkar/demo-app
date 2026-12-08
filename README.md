@@ -1,4 +1,6 @@
 
+https://ui2.veriklick.com/VideoScheduleEmailStatus/Update/Cbd533e6503bfe82a5dbd/1/2
+
 
 https://teams.microsoft.com/meet/434502794760696?p=Yw3ourNGWUX2OCbu9D
 
