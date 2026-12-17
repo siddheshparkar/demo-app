@@ -1,6 +1,10 @@
 https://ui2.veriklick.com/meet-without-video/C66486d3d-fb6-a66d6-8
 
 
+https://www.hackerrank.com/tests/8di6oh70b37/login?b=eyJ1c2VybmFtZSI6InNpZHBhcmthcjQ1NkBnbWFpbC5jb20iLCJwYXNzd29yZCI6ImMxMzllYmI4IiwiaGlkZSI6dHJ1ZSwiaGlkZVN3aXRjaEFjY291bnQiOmZhbHNlLCJoaWRlU2hhcmVIYWNrZXJQcm9maWxlIjpmYWxzZSwiYWNjb21tb2RhdGlvbnMiOm51bGx9
+
+
+
 https://teams.microsoft.com/l/meetup-join/19%3ameeting_M2Y4MWNjMWEtNzk0OC00MjAwLWE4MTctMjc3N2I1OWIyOWFh%40thread.v2/0?context=%7b%22Tid%22%3a%224adae17a-ae8f-4ebe-b9b9-730105aa1002%22%2c%22Oid%22%3a%2226c99625-5473-414f-a47b-c734b0b77993%22%7d
 
 
