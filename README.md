@@ -1,6 +1,9 @@
 https://ui2.veriklick.com/meet-without-video/C66486d3d-fb6-a66d6-8
 
 
+https://collect.equal.in/?transaction_id=b3930ee1-641d-46bb-914d-721c97402b9d&mb=OTQyMDE4NzI0Ng==
+
+
 https://www.hackerrank.com/tests/8di6oh70b37/login?b=eyJ1c2VybmFtZSI6InNpZHBhcmthcjQ1NkBnbWFpbC5jb20iLCJwYXNzd29yZCI6ImMxMzllYmI4IiwiaGlkZSI6dHJ1ZSwiaGlkZVN3aXRjaEFjY291bnQiOmZhbHNlLCJoaWRlU2hhcmVIYWNrZXJQcm9maWxlIjpmYWxzZSwiYWNjb21tb2RhdGlvbnMiOm51bGx9
 
 
